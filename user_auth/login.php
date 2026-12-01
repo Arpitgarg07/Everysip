@@ -61,7 +61,7 @@ if (!empty($message)) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - EverySip</title>
+    <title>Login - everysip</title>
     <link rel="stylesheet" href="../style.css">
     <style>
         .auth-container {
