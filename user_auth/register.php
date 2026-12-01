@@ -46,7 +46,7 @@ if (!empty($message)) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register - EverySip</title>
+    <title>Register - everysip</title>
     <link rel="stylesheet" href="../style.css">
     <style>
         .auth-container {
